@@ -4,7 +4,7 @@
 
 [![build](https://github.com/WXies-Team/ColorApkExtractor/actions/workflows/analysis.yml/badge.svg)](https://github.com/WXies-Team/ColorApkExtractor/actions/workflows/analysis.yml) [![release](https://img.shields.io/github/v/release/WXies-Team/ColorApkExtractor)](https://github.com/WXies-Team/ColorApkExtractor/releases)
 
-一个处理 ColorOS ROM 的命令行工具：把 ROM 里的镜像解包，取出并整理系统 APK——改包名、改版本号、改文件名，按需清理。
+一个处理 ColorOS ROM 的命令行工具：解包 ROM 里的镜像，取出并整理系统 APK——改包名、改版本号、改文件名，按需清理。
 
 ## 它能做什么
 
