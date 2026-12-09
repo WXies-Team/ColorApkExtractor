@@ -31,3 +31,6 @@ my_stock/
 my_product/
 config/
 tools/
+
+# 发版流水线生成物（发布说明源文件在 releases/，必须提交）
+/release.md
