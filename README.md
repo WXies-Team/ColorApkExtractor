@@ -2,7 +2,7 @@
 
 > 从 ColorOS ROM 提取、解包和重命名 APK，解压即用的跨平台工具
 
-[![build](https://github.com/WXies-Team/ColorApkExtractor/actions/workflows/analysis.yml/badge.svg)](https://github.com/WXies-Team/ColorApkExtractor/actions/workflows/analysis.yml) [![release](https://img.shields.io/github/v/release/WXies-Team/ColorApkExtractor)](https://github.com/WXies-Team/ColorApkExtractor/releases)
+[![release](https://img.shields.io/github/v/release/WXies-Team/ColorApkExtractor)](https://github.com/WXies-Team/ColorApkExtractor/releases)
 
 一个处理 ColorOS ROM 的命令行工具：解包 ROM 里的镜像，取出并整理系统 APK——改包名、改版本号、改文件名，按需清理。
 
